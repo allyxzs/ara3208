@@ -1,0 +1,33 @@
+{
+ "n": 3208,
+ "name": "Blacksmithing Technique Coach",
+ "function": "builds a timed step-by-step session plan for blacksmithing practice, with rest blocks",
+ "palette": "#f97316",
+ "layout": "rail",
+ "port": 32080,
+ "defaults": [
+  8.0,
+  15.0,
+  10.0,
+  3.0
+ ],
+ "result": [
+  190.0,
+  9.5,
+  120.0,
+  36.84
+ ],
+ "inputs": [
+  "Steps in the session",
+  "Minutes per step",
+  "Rest between steps (min)",
+  "Sessions planned"
+ ],
+ "outputs": [
+  "Minutes per session",
+  "Total practice hours",
+  "Focused work (min/session)",
+  "Rest share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M15 45 H95 L70 62 H55 V80 H75 V92 H40 V80 H52 V62 H30 Z\" fill=\"#f97316\"/></svg>"
+}
